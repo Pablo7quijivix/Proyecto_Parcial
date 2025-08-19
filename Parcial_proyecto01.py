@@ -1,0 +1,1 @@
+print("print inicial del parcial")
